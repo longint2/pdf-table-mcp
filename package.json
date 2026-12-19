@@ -1,0 +1,52 @@
+{
+  "name": "pdf-table-mcp",
+  "version": "0.1.0",
+  "description": "Zero-native-dependency MCP server for extracting structured tables from PDFs into Markdown, CSV, or JSON with coordinate-based column alignment.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "pdf-table-mcp": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "SKILL.md",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "pdf",
+    "pdf-table",
+    "table-extraction",
+    "csv",
+    "markdown",
+    "claude",
+    "cursor"
+  ],
+  "author": "longint2",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/longint2/pdf-table-mcp.git"
+  },
+  "homepage": "https://github.com/longint2/pdf-table-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/longint2/pdf-table-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "pdfjs-dist": "^5.6.205",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}
