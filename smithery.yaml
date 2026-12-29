@@ -6,5 +6,5 @@ startCommand:
   commandFunction: |-
     () => ({
       command: "npx",
-      args: ["-y", "pdf-table-mcp"]
+      args: ["-y", "github:longint2/pdf-table-mcp"]
     })
